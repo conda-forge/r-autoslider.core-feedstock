@@ -3,7 +3,7 @@
 
 package:
   name: r-autoslider.core
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c3f3ac9c00e7c30b299a66e7d8ee3d96f8d682f73412187e56c2cbd542adb88a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
